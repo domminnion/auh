@@ -1,0 +1,16 @@
+# Local backups and configuration bundles
+private-backups/
+*.backup
+*.bundle
+
+# Build output and user settings
+**/bin/
+**/obj/
+**/.vs/
+artifacts/
+TestResults/
+*.user
+*.suo
+
+# Local website checkout
+amnesia-user-helper-site/

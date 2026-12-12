@@ -1,0 +1,244 @@
+<!-- ===== Strings.en.xaml ===== -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- UI -->
+    <sys:String x:Key="L_Language">Lang:</sys:String>
+
+    <sys:String x:Key="L_LoadBackup">Load backup</sys:String>
+    <sys:String x:Key="L_ReplaceBackup">Replace backup</sys:String>
+
+    <sys:String x:Key="L_LoadMasterlist">Load list</sys:String>
+    <sys:String x:Key="L_ClearList">Clear list</sys:String>
+    <sys:String x:Key="L_ScanSystem">Scan</sys:String>
+
+    <sys:String x:Key="L_Filter">Filter:</sys:String>
+    <sys:String x:Key="L_ClearFilter">Clear filter</sys:String>
+
+    <sys:String x:Key="L_Show">Show</sys:String>
+    <sys:String x:Key="L_ShowMarked">Show marked</sys:String>
+    <sys:String x:Key="L_ShowAll">Show all</sys:String>
+
+    <!-- LEFT column tooltip -->
+    <sys:String x:Key="L_VpnColHint">Split-tunneling marks for generating a new backup: ✓ = via VPN, ☐ = bypass. Does not change the loaded backup on the right → editing the current backup is in the right column context menu.</sys:String>
+
+    <!-- Reset -->
+    <sys:String x:Key="L_ResetShort">Reset</sys:String>
+    <sys:String x:Key="L_ResetHint">Return the app to the initial state (clears backup, list, marks; reverts Fix local if active).</sys:String>
+
+    <sys:String x:Key="L_ResetTitle">Reset</sys:String>
+    <sys:String x:Key="L_ResetLineBase">You have unsaved data. What do you want to do?</sys:String>
+    <sys:String x:Key="L_ResetLineEdited">• Edits in the loaded backup (right column)</sys:String>
+    <sys:String x:Key="L_ResetLineMarks">• “Via VPN” marks for generation (left column)</sys:String>
+    <sys:String x:Key="L_ResetLineLocalFix">• “Fix local” is active (it will be reverted)</sys:String>
+
+    <sys:String x:Key="L_ResetSaveAndReset">Save and reset</sys:String>
+    <sys:String x:Key="L_ResetWithoutSaving">Reset without saving</sys:String>
+    <sys:String x:Key="L_ResetCancel">Cancel</sys:String>
+
+    <!-- Config Exchange -->
+    <sys:String x:Key="L_ConfigExchangeBtn">Config Exchange</sys:String>
+    <sys:String x:Key="L_ConfigExchangeTitle">Configuration Exchange</sys:String>
+    <sys:String x:Key="L_ConfigExchangeHeader">Configuration Exchange</sys:String>
+    <sys:String x:Key="L_ConfigExchangeDisclaimer">Share or apply split-tunneling rules. Templates do not contain VPN keys. Your credentials remain private.</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeShareTitle">Share Configuration</sys:String>
+    <sys:String x:Key="L_ConfigExchangeShareHint">Create a template without VPN keys (apps-only policy).</sys:String>
+    <sys:String x:Key="L_ConfigExchangeApplyTitle">Apply Shared Configuration</sys:String>
+    <sys:String x:Key="L_ConfigExchangeApplyHint">Combine a template with your own working VPN backup.</sys:String>
+
+    <sys:String x:Key="L_SelectMyBackup">Select My Backup</sys:String>
+    <sys:String x:Key="L_SelectTemplate">Select Template</sys:String>
+    <sys:String x:Key="L_CreateTemplate">Create Template</sys:String>
+    <sys:String x:Key="L_SaveTemplate">Save Template</sys:String>
+    <sys:String x:Key="L_BuildWorkingBackup">Build Working Backup</sys:String>
+    <sys:String x:Key="L_BuildNoteKeysUnchanged">Your VPN keys and servers remain unchanged.</sys:String>
+
+    <sys:String x:Key="L_NormalizePaths">Normalize paths (portable template)</sys:String>
+    <sys:String x:Key="L_ExpandTemplatePaths">Expand template paths on this PC</sys:String>
+    <sys:String x:Key="L_OverrideAdvancedSettings">Override advanced settings (routeMode, DNS, etc.)</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeTemplateFilter">AUH template (*.template.backup)|*.template.backup|All files (*.*)|*.*</sys:String>
+    <sys:String x:Key="L_ConfigExchangeSaveTemplateTitle">Save template</sys:String>
+    <sys:String x:Key="L_ConfigExchangeSelectTemplateTitle">Select template</sys:String>
+    <sys:String x:Key="L_ConfigExchangeSaveBuiltTitle">Save working backup</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeStatusReady">Ready</sys:String>
+    <sys:String x:Key="L_ConfigExchangeShareSelected">Backup selected. Create a template.</sys:String>
+    <sys:String x:Key="L_ConfigExchangeTemplateSelected">Template selected. Select your backup and build.</sys:String>
+    <sys:String x:Key="L_ConfigExchangeApplyBackupSelected">Your backup selected. Build working backup.</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeErrNeedBackup">Select a backup file first.</sys:String>
+    <sys:String x:Key="L_ConfigExchangeErrNeedTemplate">Select a template first.</sys:String>
+    <sys:String x:Key="L_ConfigExchangeErrNeedTemplateCreateFirst">Create a template first.</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeTemplateCreatedFmt">Template created. Paths: {0}, missing on this PC: {1}</sys:String>
+    <sys:String x:Key="L_ConfigExchangeTemplateSaved">Template saved.</sys:String>
+    <sys:String x:Key="L_ConfigExchangeBuiltFmt">Working backup built. Paths: {0}, missing on this PC: {1}</sys:String>
+    <sys:String x:Key="L_ConfigExchangeBuiltSaved">Working backup saved.</sys:String>
+
+    <!-- Help -->
+    <sys:String x:Key="L_Help">Help</sys:String>
+    <sys:String x:Key="L_Copyright">© 2026 fagomson</sys:String>
+    <sys:String x:Key="L_HelpTitle">Help — Amnesia User Helper</sys:String>
+    <sys:String x:Key="L_HelpAbout">About</sys:String>
+    <sys:String x:Key="L_HelpQuickStart">Quick start</sys:String>
+    <sys:String x:Key="L_HelpModes">Modes</sys:String>
+    <sys:String x:Key="L_HelpExchange">Configuration exchange</sys:String>
+    <sys:String x:Key="L_HelpSolutions">Recommended solutions</sys:String>
+    <sys:String x:Key="L_HelpFaq">FAQ</sys:String>
+    <sys:String x:Key="L_HelpBack">Back</sys:String>
+    <sys:String x:Key="L_HelpForward">Forward</sys:String>
+    <sys:String x:Key="L_HelpMissingText">Help text not found: {0}</sys:String>
+
+    <!-- Columns -->
+    <sys:String x:Key="L_ColVpn">VPN</sys:String>
+    <sys:String x:Key="L_ColExe">EXE</sys:String>
+    <sys:String x:Key="L_ColPath">Path</sys:String>
+    <sys:String x:Key="L_ColInBackup">VPN in backup</sys:String>
+
+    <sys:String x:Key="L_InBackupHintShort">✓ = via VPN (NOT in ExceptApps), ☐ = bypass (IN ExceptApps). Menu switches the rule (no duplicates).</sys:String>
+    <sys:String x:Key="L_InBackupHint">This column reflects split-tunneling rules stored in the loaded .backup. Checked means the app goes via VPN (it is NOT in Conf/ExceptApps). Unchecked means bypass VPN (it IS in Conf/ExceptApps). The context menu toggles the routing rule for the selected EXE — no duplicates are created.</sys:String>
+
+    <!-- Actions -->
+    <sys:String x:Key="L_MarkAll">Mark all</sys:String>
+    <sys:String x:Key="L_ClearAllMarks">Clear marks</sys:String>
+    <sys:String x:Key="L_ReverseVpnMarks">Reverse marks</sys:String>
+    <sys:String x:Key="L_ReverseVpnMarksHint">Unchecks marked apps and checks unmarked apps across the full list, including rows hidden by search. Protected system files stay unchanged.</sys:String>
+    <sys:String x:Key="L_ToastVpnMarksReversed">Marks reversed across the full list.</sys:String>
+    <sys:String x:Key="L_EdgePreset">Edge via VPN</sys:String>
+    <sys:String x:Key="L_DiscordPreset">Discord via VPN</sys:String>
+    <sys:String x:Key="L_FirefoxPreset">Firefox via VPN</sys:String>
+    <sys:String x:Key="L_YandexPreset">Yandex via VPN</sys:String>
+    <sys:String x:Key="L_ChromePreset">Chrome via VPN</sys:String>
+    <sys:String x:Key="L_OperaPreset">Opera via VPN</sys:String>
+
+    <sys:String x:Key="L_MarkSelected">Mark selected</sys:String>
+    <sys:String x:Key="L_ClearSelected">Clear selected</sys:String>
+    <sys:String x:Key="L_SaveBackup">Save backup</sys:String>
+    <sys:String x:Key="L_BackupProtectionApplied">AUH kept protected Windows paths out of the VPN bypass list ({0} skipped).</sys:String>
+    <sys:String x:Key="L_DnsRoutingLocked">AUH keeps this Windows system file out of the VPN bypass list.</sys:String>
+    <sys:String x:Key="L_ProtectionWouldEmptyList">The VPN bypass list contains only protected Windows system files. Add at least one app that should connect directly.</sys:String>
+
+    <sys:String x:Key="L_FixLocalNow">Fix local</sys:String>
+    <sys:String x:Key="L_UndoFixLocalNow">Undo local fix</sys:String>
+
+    <sys:String x:Key="L_NetworkHelpBtn">Network help</sys:String>
+    <sys:String x:Key="L_NetworkHelpTitle">Network help</sys:String>
+    <sys:String x:Key="L_NetworkHelpDesc">Small recovery tools for cases when Amnezia VPN or its virtual adapter interferes with normal internet access.</sys:String>
+    <sys:String x:Key="L_RestoreInternet">Restore internet</sys:String>
+    <sys:String x:Key="L_RestoreInternetWarn">No obvious stuck VPN adapter may be detected, but running this action will disconnect the current VPN connection. Continue?</sys:String>
+    <sys:String x:Key="L_RestoreInternetDoneFmt">Disabled VPN adapters:{0}{1}</sys:String>
+    <sys:String x:Key="L_RestoreInternetNothing">No stuck VPN adapters were detected. The current VPN connection was disconnected.</sys:String>
+
+    <!-- Start overlay -->
+    <sys:String x:Key="L_StartTitle">Amnesia User Helper</sys:String>
+    <sys:String x:Key="L_StartDesc">A utility to prepare Amnezia VPN backup (.backup) and configure split tunneling on Windows.</sys:String>
+    <sys:String x:Key="L_StartStepsHeader">Quick steps:</sys:String>
+    <sys:String x:Key="L_StartStep1">1) Load a backup (.backup)</sys:String>
+    <sys:String x:Key="L_StartStep2">2) Click “Scan” or load a master list</sys:String>
+    <sys:String x:Key="L_StartStep3">3) Mark apps that must go via VPN</sys:String>
+    <sys:String x:Key="L_StartStep4">4) Save the new backup and restore it in Amnezia VPN</sys:String>
+    <sys:String x:Key="L_StartNote">The app does not control VPN connections directly and does not change Windows network settings (except the “Fix local” button).</sys:String>
+
+    <!-- VPN summary -->
+    <sys:String x:Key="L_VpnSummaryZero">via VPN: 0 apps</sys:String>
+    <sys:String x:Key="L_VpnSummaryFormat">via VPN: {0} apps ({1}…)</sys:String>
+
+    <!-- Dialogs / Messages -->
+    <sys:String x:Key="L_DlgSelectBackupTitle">Select .backup file</sys:String>
+    <sys:String x:Key="L_DlgBackupFilter">Amnezia backup (*.backup)|*.backup|All files (*.*)|*.*</sys:String>
+    <sys:String x:Key="L_DlgBackupSaveFilter">Amnezia backup (*.backup)|*.backup</sys:String>
+
+    <sys:String x:Key="L_DlgSelectMasterTitle">Select masterlist (.txt), one path per line</sys:String>
+    <sys:String x:Key="L_DlgMasterFilter">Text files (*.txt)|*.txt|All files (*.*)|*.*</sys:String>
+
+    <sys:String x:Key="L_DlgSaveBackupTitle">Save generated backup</sys:String>
+    <sys:String x:Key="L_DlgSaveEditedBackupTitle">Save edited backup</sys:String>
+
+    <sys:String x:Key="L_MsgOk">OK</sys:String>
+    <sys:String x:Key="L_MsgError">Error</sys:String>
+    <sys:String x:Key="L_MsgBackupSaved" xml:space="preserve">Backup saved. Next steps:&#10;&#10;1. Disconnect the VPN in Amnezia and restore this file.&#10;2. Save your work and fully exit the apps whose routing changed. For Edge, check that no msedge.exe processes remain in Task Manager.&#10;3. Connect to the VPN, then reopen the apps.&#10;&#10;If the VPN does not connect, quit Amnezia from its system tray icon, reopen it, and try again.</sys:String>
+
+    <sys:String x:Key="L_MsgConfirm">Confirm</sys:String>
+
+    <sys:String x:Key="L_VpnAppsDialogTitle">Apps via VPN</sys:String>
+    <sys:String x:Key="L_Copy">Copy</sys:String>
+    <sys:String x:Key="L_ApplyToFilter">Apply to filter</sys:String>
+    <sys:String x:Key="L_Close">Close</sys:String>
+    <sys:String x:Key="L_Copied">Copied to clipboard.</sys:String>
+
+    <sys:String x:Key="L_FixLocalWarn">This temporarily changes interface metrics. New connections may go outside VPN. Continue?</sys:String>
+    <sys:String x:Key="L_FixLocalApplied">Local fix applied (metrics changed). To revert, click “Undo local fix”.</sys:String>
+    <sys:String x:Key="L_FixLocalRestored">Metrics restored.</sys:String>
+
+    <sys:String x:Key="L_CloseWithLocalFixWarn">Local fix is active (metrics changed). Undo it before exit?</sys:String>
+
+    <!-- Status / Stats -->
+    <sys:String x:Key="L_StatusReady">Ready</sys:String>
+    <sys:String x:Key="L_StatusScanning">Scanning…</sys:String>
+    <sys:String x:Key="L_StatusError">Error</sys:String>
+    <sys:String x:Key="L_StatusScanningProgress">Scanning… Dirs: {0} | EXE: {1}</sys:String>
+
+    <sys:String x:Key="L_StatsFormat">Total: {0} | VPN: {1} | In backup: {2}</sys:String>
+    <sys:String x:Key="L_ScannedCount">Scanned EXE: {0}</sys:String>
+    <sys:String x:Key="L_FoundCount">Found: {0}</sys:String>
+    <sys:String x:Key="L_ListCleared">List cleared</sys:String>
+
+    <!-- Dirty / Toasts -->
+    <sys:String x:Key="L_UnsavedChanges">Unsaved changes</sys:String>
+
+    <sys:String x:Key="L_ToastNeedBackup">Load a backup first.</sys:String>
+    <sys:String x:Key="L_ToastNowViaVpn">{0}: now via VPN</sys:String>
+    <sys:String x:Key="L_ToastNowBypass">{0}: now bypass VPN</sys:String>
+
+    <sys:String x:Key="L_ToastReverted">Reverted</sys:String>
+    <sys:String x:Key="L_ToastAllReverted">All changes reverted</sys:String>
+    <sys:String x:Key="L_ToastBackupSaved">Backup saved</sys:String>
+    <sys:String x:Key="L_ToastGeneratedBackupSaved">Generated backup saved</sys:String>
+
+    <!-- Context menu: Backup column -->
+    <sys:String x:Key="L_CmToggle">Toggle (VPN / bypass)</sys:String>
+    <sys:String x:Key="L_CmSetViaVpn">Set: via VPN</sys:String>
+    <sys:String x:Key="L_CmSetBypass">Set: bypass VPN</sys:String>
+    <sys:String x:Key="L_CmRevertRow">Revert (this row)</sys:String>
+    <sys:String x:Key="L_CmRevertAll">Revert all changes</sys:String>
+    <sys:String x:Key="L_CmSaveEditsToLoaded">Save edits to loaded file</sys:String>
+    <sys:String x:Key="L_CmSaveEditsAs">Save edits as…</sys:String>
+
+    <!-- Errors -->
+    <sys:String x:Key="L_ErrLoadedBackupPathEmpty">Loaded backup path is empty.</sys:String>
+
+    <sys:String x:Key="L_ErrBackupInvalid">Backup JSON is invalid.</sys:String>
+    <sys:String x:Key="L_ErrSystemDrive">Cannot determine system drive.</sys:String>
+    <sys:String x:Key="L_ErrScanFailed">Scan failed: {0}</sys:String>
+    <sys:String x:Key="L_ErrNeedBackup">Load a .backup file first.</sys:String>
+    <sys:String x:Key="L_ErrNeedList">Load masterlist (.txt) first.</sys:String>
+
+    <sys:String x:Key="L_ErrFileNotFound">File not found.</sys:String>
+
+    <sys:String x:Key="L_ErrBackupNotJson">Invalid file. Expected an Amnezia .backup (JSON).</sys:String>
+    <sys:String x:Key="L_ErrBackupInvalidJson">Invalid .backup file (cannot parse JSON).</sys:String>
+    <sys:String x:Key="L_ErrBackupReadFailed">Failed to read the file.</sys:String>
+    <sys:String x:Key="L_ErrBackupNotBackup">Invalid .backup file (this is not an Amnezia VPN backup).</sys:String>
+    <sys:String x:Key="L_ErrBackupPlatform">To configure apps, export a backup from Amnezia VPN on Windows. The Windows client may clear the app list when importing a backup from another platform.</sys:String>
+    <sys:String x:Key="L_ErrTemplateAppsMissing">The template is missing its app exclusion list. Create a new template in AUH.</sys:String>
+
+    <sys:String x:Key="L_ErrMasterlistLooksJson">Invalid list. This looks like a JSON/backup file. Select a .txt masterlist.</sys:String>
+    <sys:String x:Key="L_ErrMasterlistReadFailed">Failed to read the masterlist.</sys:String>
+    <sys:String x:Key="L_ErrMasterlistEmpty">The masterlist is empty or contains no valid paths.</sys:String>
+
+    <sys:String x:Key="L_ErrWithDetails">{0}&#x0A;&#x0A;Details: {1}</sys:String>
+
+    <sys:String x:Key="L_ToastReplaceBlocked">Replace is locked. Use Reset.</sys:String>
+    <sys:String x:Key="L_ErrReplaceBlocked">Backup replace is locked after you start marking apps. Use Reset to start over.</sys:String>
+
+    <sys:String x:Key="L_ErrFixLocalStart">Failed to start PowerShell.</sys:String>
+    <sys:String x:Key="L_ErrFixLocalFailed">Failed to apply local fix.</sys:String>
+    <sys:String x:Key="L_ErrFixLocalFailedFmt">Local fix not applied: {0}</sys:String>
+    <sys:String x:Key="L_ErrFixLocalDetect">Cannot auto-detect LAN/VPN interfaces. Ensure VPN is up and you have a normal default gateway.</sys:String>
+    <sys:String x:Key="L_ErrFixLocalNoBackup">Nothing to undo. Apply local fix first.</sys:String>
+    <sys:String x:Key="L_ErrFixLocalParse">Failed to parse PowerShell output.</sys:String>
+
+</ResourceDictionary>

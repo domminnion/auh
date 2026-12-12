@@ -1,0 +1,248 @@
+<!-- ===== Strings.ru.xaml ===== -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- UI -->
+    <sys:String x:Key="L_Language">Язык:</sys:String>
+
+    <sys:String x:Key="L_LoadBackup">Загрузить backup</sys:String>
+    <sys:String x:Key="L_ReplaceBackup">Заменить backup</sys:String>
+
+    <sys:String x:Key="L_LoadMasterlist">Загрузить список</sys:String>
+    <sys:String x:Key="L_ClearList">Очистить лист</sys:String>
+    <sys:String x:Key="L_ScanSystem">Сканировать</sys:String>
+
+    <sys:String x:Key="L_Filter">Поиск:</sys:String>
+    <sys:String x:Key="L_ClearFilter">Очистить фильтр</sys:String>
+
+    <sys:String x:Key="L_Show">Показать</sys:String>
+    <sys:String x:Key="L_ShowMarked">Показать отмеченные</sys:String>
+    <sys:String x:Key="L_ShowAll">Показать всё</sys:String>
+
+    <!-- LEFT column tooltip -->
+    <sys:String x:Key="L_VpnColHint">Разметка split-tunneling для генерации нового backup: ✓ = через VPN, ☐ = мимо VPN. Не изменяет загруженный backup справа → редактирование текущего backup — в контекстном меню правой колонки.</sys:String>
+
+    <!-- Reset -->
+    <sys:String x:Key="L_ResetShort">Сброс</sys:String>
+    <sys:String x:Key="L_ResetHint">Вернуть программу в состояние первого запуска (очистить backup, список, отметки; если активна “Починить локалку” — сделать откат).</sys:String>
+
+    <sys:String x:Key="L_ResetTitle">Сброс</sys:String>
+    <sys:String x:Key="L_ResetLineBase">Есть несохранённые данные. Что сделать?</sys:String>
+    <sys:String x:Key="L_ResetLineEdited">• Изменения в загруженном backup (правая колонка)</sys:String>
+    <sys:String x:Key="L_ResetLineMarks">• Разметка “через VPN” для генерации (левая колонка)</sys:String>
+    <sys:String x:Key="L_ResetLineLocalFix">• Активна “Починить локалку” (будет выполнен откат)</sys:String>
+
+    <sys:String x:Key="L_ResetSaveAndReset">Сохранить и сбросить</sys:String>
+    <sys:String x:Key="L_ResetWithoutSaving">Сбросить без сохранения</sys:String>
+    <sys:String x:Key="L_ResetCancel">Отмена</sys:String>
+
+    <!-- Config Exchange -->
+    <sys:String x:Key="L_ConfigExchangeBtn">Обмен конфигурациями</sys:String>
+    <sys:String x:Key="L_ConfigExchangeTitle">Обмен конфигурациями</sys:String>
+    <sys:String x:Key="L_ConfigExchangeHeader">Обмен конфигурациями</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeDisclaimer">Этот инструмент позволяет делиться правилами split-tunneling (какие приложения идут через VPN). Шаблон НЕ содержит VPN-ключей и серверов. Чтобы получить рабочий backup, шаблон нужно объединить с вашим собственным рабочим backup (ваши ключи останутся только у вас).</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeShareTitle">Поделиться правилами</sys:String>
+    <sys:String x:Key="L_ConfigExchangeShareHint">Создайте шаблон без ключей (только список приложений и базовые флаги split-tunneling).</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeApplyTitle">Применить шаблон</sys:String>
+    <sys:String x:Key="L_ConfigExchangeApplyHint">Соберите рабочий backup: ваш backup + шаблон. В результате будет переноситься список приложений, а ключи/сервер останутся вашими.</sys:String>
+
+    <sys:String x:Key="L_SelectMyBackup">Выбрать мой backup</sys:String>
+    <sys:String x:Key="L_SelectTemplate">Выбрать шаблон</sys:String>
+    <sys:String x:Key="L_CreateTemplate">Создать шаблон</sys:String>
+    <sys:String x:Key="L_SaveTemplate">Сохранить шаблон</sys:String>
+    <sys:String x:Key="L_BuildWorkingBackup">Собрать рабочий backup</sys:String>
+
+    <sys:String x:Key="L_BuildNoteKeysUnchanged">Ваши VPN-ключи и сервер не меняются — переносится только список приложений.</sys:String>
+
+    <sys:String x:Key="L_NormalizePaths">Нормализовать пути (переносимый шаблон)</sys:String>
+    <sys:String x:Key="L_ExpandTemplatePaths">Развернуть пути шаблона на этом ПК</sys:String>
+    <sys:String x:Key="L_OverrideAdvancedSettings">Перезаписать доп. настройки (routeMode, DNS и т.п.)</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeTemplateFilter">Шаблон AUH (*.template.backup)|*.template.backup|Все файлы (*.*)|*.*</sys:String>
+    <sys:String x:Key="L_ConfigExchangeSaveTemplateTitle">Сохранить шаблон</sys:String>
+    <sys:String x:Key="L_ConfigExchangeSelectTemplateTitle">Выбрать шаблон</sys:String>
+    <sys:String x:Key="L_ConfigExchangeSaveBuiltTitle">Сохранить рабочий backup</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeStatusReady">Готово</sys:String>
+    <sys:String x:Key="L_ConfigExchangeShareSelected">Backup выбран. Создайте шаблон.</sys:String>
+    <sys:String x:Key="L_ConfigExchangeTemplateSelected">Шаблон выбран. Выберите свой backup и соберите.</sys:String>
+    <sys:String x:Key="L_ConfigExchangeApplyBackupSelected">Ваш backup выбран. Соберите рабочий backup.</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeErrNeedBackup">Сначала выберите backup.</sys:String>
+    <sys:String x:Key="L_ConfigExchangeErrNeedTemplate">Сначала выберите шаблон.</sys:String>
+    <sys:String x:Key="L_ConfigExchangeErrNeedTemplateCreateFirst">Сначала создайте шаблон.</sys:String>
+
+    <sys:String x:Key="L_ConfigExchangeTemplateCreatedFmt">Шаблон создан. Путей: {0}, не найдено на этом ПК: {1}</sys:String>
+    <sys:String x:Key="L_ConfigExchangeTemplateSaved">Шаблон сохранён.</sys:String>
+    <sys:String x:Key="L_ConfigExchangeBuiltFmt">Рабочий backup собран. Путей: {0}, не найдено на этом ПК: {1}</sys:String>
+    <sys:String x:Key="L_ConfigExchangeBuiltSaved">Рабочий backup сохранён.</sys:String>
+
+    <!-- Help -->
+    <sys:String x:Key="L_Help">Справка</sys:String>
+    <sys:String x:Key="L_Copyright">© 2026 fagomson</sys:String>
+    <sys:String x:Key="L_HelpTitle">Справка — Amnesia User Helper</sys:String>
+    <sys:String x:Key="L_HelpAbout">О программе</sys:String>
+    <sys:String x:Key="L_HelpQuickStart">Быстрый старт</sys:String>
+    <sys:String x:Key="L_HelpModes">Режимы работы</sys:String>
+    <sys:String x:Key="L_HelpExchange">Обмен конфигурациями</sys:String>
+    <sys:String x:Key="L_HelpSolutions">Рекомендуемые решения</sys:String>
+    <sys:String x:Key="L_HelpFaq">FAQ</sys:String>
+    <sys:String x:Key="L_HelpBack">Назад</sys:String>
+    <sys:String x:Key="L_HelpForward">Вперёд</sys:String>
+    <sys:String x:Key="L_HelpMissingText">Текст справки не найден: {0}</sys:String>
+
+    <!-- Columns -->
+    <sys:String x:Key="L_ColVpn">Через VPN</sys:String>
+    <sys:String x:Key="L_ColExe">EXE</sys:String>
+    <sys:String x:Key="L_ColPath">Путь</sys:String>
+    <sys:String x:Key="L_ColInBackup">VPN в backup</sys:String>
+
+    <sys:String x:Key="L_InBackupHintShort">✓ = через VPN (НЕ в ExceptApps), ☐ = мимо VPN (В ExceptApps). Меню переключает правило (без дублей).</sys:String>
+    <sys:String x:Key="L_InBackupHint">Эта колонка показывает правила split-tunneling из загруженного .backup. Галочка = приложение идёт через VPN (его НЕТ в Conf/ExceptApps). Пусто = мимо VPN (оно ЕСТЬ в Conf/ExceptApps). Контекстное меню переключает правило для выбранного EXE — дубликаты не создаются.</sys:String>
+
+    <!-- Actions -->
+    <sys:String x:Key="L_MarkAll">Отметить всё</sys:String>
+    <sys:String x:Key="L_ClearAllMarks">Снять все отметки</sys:String>
+    <sys:String x:Key="L_ReverseVpnMarks">Отметить наоборот</sys:String>
+    <sys:String x:Key="L_ReverseVpnMarksHint">Снимает поставленные галочки и ставит их там, где было пусто, во всём списке, включая строки, скрытые поиском. Защищённые системные файлы не меняются.</sys:String>
+    <sys:String x:Key="L_ToastVpnMarksReversed">Отметки во всём списке изменены на противоположные.</sys:String>
+    <sys:String x:Key="L_EdgePreset">Edge через VPN</sys:String>
+    <sys:String x:Key="L_DiscordPreset">Discord через VPN</sys:String>
+    <sys:String x:Key="L_FirefoxPreset">Firefox через VPN</sys:String>
+    <sys:String x:Key="L_YandexPreset">Yandex через VPN</sys:String>
+    <sys:String x:Key="L_ChromePreset">Chrome через VPN</sys:String>
+    <sys:String x:Key="L_OperaPreset">Opera через VPN</sys:String>
+
+    <sys:String x:Key="L_MarkSelected">Отметить выбранные</sys:String>
+    <sys:String x:Key="L_ClearSelected">Снять отметки</sys:String>
+    <sys:String x:Key="L_SaveBackup">Сохранить backup</sys:String>
+    <sys:String x:Key="L_BackupProtectionApplied">AUH пропустил защищённые пути Windows при записи списка обхода VPN (всего {0}).</sys:String>
+    <sys:String x:Key="L_DnsRoutingLocked">AUH защищает этот системный файл Windows от добавления в обход VPN.</sys:String>
+    <sys:String x:Key="L_ProtectionWouldEmptyList">В списке обхода VPN остались только защищённые системные файлы Windows. Добавьте хотя бы одно приложение, которое должно работать напрямую.</sys:String>
+
+    <sys:String x:Key="L_FixLocalNow">Починить локалку</sys:String>
+    <sys:String x:Key="L_UndoFixLocalNow">Откатить локалку</sys:String>
+
+    <sys:String x:Key="L_NetworkHelpBtn">Сетевая помощь</sys:String>
+    <sys:String x:Key="L_NetworkHelpTitle">Сетевая помощь</sys:String>
+    <sys:String x:Key="L_NetworkHelpDesc">Небольшие инструменты восстановления на случай, если Amnezia VPN или её виртуальный адаптер мешают обычному доступу в интернет.</sys:String>
+    <sys:String x:Key="L_RestoreInternet">Вернуть интернет</sys:String>
+    <sys:String x:Key="L_RestoreInternetWarn">Явных проблем с залипшим VPN-адаптером может не быть, но при выполнении этой команды текущее VPN-соединение будет разорвано. Продолжить?</sys:String>
+    <sys:String x:Key="L_RestoreInternetDoneFmt">Отключены VPN-адаптеры:{0}{1}</sys:String>
+    <sys:String x:Key="L_RestoreInternetNothing">Залипшие VPN-адаптеры не обнаружены. Текущее VPN-соединение было разорвано.</sys:String>
+
+    <!-- Start overlay -->
+    <sys:String x:Key="L_StartTitle">Amnesia User Helper</sys:String>
+    <sys:String x:Key="L_StartDesc">Утилита для подготовки backup-файла Amnezia VPN (.backup) и настройки split tunneling на Windows.</sys:String>
+    <sys:String x:Key="L_StartStepsHeader">Быстрый порядок действий:</sys:String>
+    <sys:String x:Key="L_StartStep1">1) Загрузите backup (.backup)</sys:String>
+    <sys:String x:Key="L_StartStep2">2) Нажмите «Сканировать» или загрузите список (master-list)</sys:String>
+    <sys:String x:Key="L_StartStep3">3) Отметьте приложения «Через VPN»</sys:String>
+    <sys:String x:Key="L_StartStep4">4) Сохраните новый backup и восстановите его в Amnezia VPN</sys:String>
+    <sys:String x:Key="L_StartNote">Программа не управляет VPN-соединениями напрямую и не меняет сетевые настройки Windows (кроме функции «Починить локалку» по кнопке).</sys:String>
+
+    <!-- VPN summary -->
+    <sys:String x:Key="L_VpnSummaryZero">через VPN: 0 программ</sys:String>
+    <sys:String x:Key="L_VpnSummaryFormat">через VPN: {0} программ ({1}…)</sys:String>
+
+    <!-- Dialogs / Messages -->
+    <sys:String x:Key="L_DlgSelectBackupTitle">Выберите файл .backup</sys:String>
+    <sys:String x:Key="L_DlgBackupFilter">Amnezia backup (*.backup)|*.backup|Все файлы (*.*)|*.*</sys:String>
+    <sys:String x:Key="L_DlgBackupSaveFilter">Amnezia backup (*.backup)|*.backup</sys:String>
+
+    <sys:String x:Key="L_DlgSelectMasterTitle">Выберите masterlist (.txt), один путь на строку</sys:String>
+    <sys:String x:Key="L_DlgMasterFilter">Текстовые файлы (*.txt)|*.txt|Все файлы (*.*)|*.*</sys:String>
+
+    <sys:String x:Key="L_DlgSaveBackupTitle">Сохранить сгенерированный backup</sys:String>
+    <sys:String x:Key="L_DlgSaveEditedBackupTitle">Сохранить отредактированный backup</sys:String>
+
+    <sys:String x:Key="L_MsgOk">ОК</sys:String>
+    <sys:String x:Key="L_MsgError">Ошибка</sys:String>
+    <sys:String x:Key="L_MsgBackupSaved" xml:space="preserve">Backup сохранён. Что дальше:&#10;&#10;1. Отключите VPN в Amnezia и восстановите этот файл.&#10;2. Сохраните работу и полностью закройте приложения, маршрут которых изменился. У Edge проверьте, что в Диспетчере задач не осталось msedge.exe.&#10;3. Подключите VPN, затем откройте приложения заново.&#10;&#10;Если VPN не подключается, выйдите из Amnezia через значок в трее, откройте её заново и повторите подключение.</sys:String>
+
+    <sys:String x:Key="L_MsgConfirm">Подтверждение</sys:String>
+
+    <sys:String x:Key="L_VpnAppsDialogTitle">Программы через VPN</sys:String>
+    <sys:String x:Key="L_Copy">Скопировать</sys:String>
+    <sys:String x:Key="L_ApplyToFilter">Вставить в фильтр</sys:String>
+    <sys:String x:Key="L_Close">Закрыть</sys:String>
+    <sys:String x:Key="L_Copied">Скопировано в буфер.</sys:String>
+
+    <sys:String x:Key="L_FixLocalWarn">Это временно меняет метрики интерфейсов. Новые соединения могут пойти мимо VPN. Продолжить?</sys:String>
+    <sys:String x:Key="L_FixLocalApplied">Локалка “починена” (метрики применены). Чтобы вернуть — нажми “Откатить локалку”.</sys:String>
+    <sys:String x:Key="L_FixLocalRestored">Метрики восстановлены.</sys:String>
+
+    <sys:String x:Key="L_CloseWithLocalFixWarn">Локалка сейчас “починена” (метрики изменены). Перед выходом сделать откат (Undo)?</sys:String>
+
+    <!-- Status / Stats -->
+    <sys:String x:Key="L_StatusReady">Готово</sys:String>
+    <sys:String x:Key="L_StatusScanning">Сканирование…</sys:String>
+    <sys:String x:Key="L_StatusError">Ошибка</sys:String>
+    <sys:String x:Key="L_StatusScanningProgress">Сканирование… Папок: {0} | EXE: {1}</sys:String>
+
+    <sys:String x:Key="L_StatsFormat">Всего: {0} | VPN: {1} | В бэкапе: {2}</sys:String>
+    <sys:String x:Key="L_ScannedCount">Просканировано EXE: {0}</sys:String>
+    <sys:String x:Key="L_FoundCount">Найдено: {0}</sys:String>
+    <sys:String x:Key="L_ListCleared">Лист очищен</sys:String>
+
+    <!-- Dirty / Toasts -->
+    <sys:String x:Key="L_UnsavedChanges">Есть несохранённые изменения</sys:String>
+
+    <sys:String x:Key="L_ToastNeedBackup">Сначала загрузите backup.</sys:String>
+    <sys:String x:Key="L_ToastNowViaVpn">{0}: теперь через VPN</sys:String>
+    <sys:String x:Key="L_ToastNowBypass">{0}: теперь мимо VPN</sys:String>
+
+    <sys:String x:Key="L_ToastReverted">Изменения отменены</sys:String>
+    <sys:String x:Key="L_ToastAllReverted">Все изменения отменены</sys:String>
+    <sys:String x:Key="L_ToastBackupSaved">Backup сохранён</sys:String>
+    <sys:String x:Key="L_ToastGeneratedBackupSaved">Сгенерированный backup сохранён</sys:String>
+
+    <!-- Context menu: Backup column -->
+    <sys:String x:Key="L_CmToggle">Переключить (VPN / мимо VPN)</sys:String>
+    <sys:String x:Key="L_CmSetViaVpn">Сделать: через VPN</sys:String>
+    <sys:String x:Key="L_CmSetBypass">Сделать: мимо VPN</sys:String>
+    <sys:String x:Key="L_CmRevertRow">Откатить (эту строку)</sys:String>
+    <sys:String x:Key="L_CmRevertAll">Откатить все изменения</sys:String>
+    <sys:String x:Key="L_CmSaveEditsToLoaded">Сохранить правки в загруженный файл</sys:String>
+    <sys:String x:Key="L_CmSaveEditsAs">Сохранить правки как…</sys:String>
+
+    <!-- Errors -->
+    <sys:String x:Key="L_ErrLoadedBackupPathEmpty">Не удалось определить путь загруженного backup.</sys:String>
+
+    <sys:String x:Key="L_ErrBackupInvalid">Файл backup повреждён или неверный формат.</sys:String>
+    <sys:String x:Key="L_ErrSystemDrive">Не удалось определить системный диск.</sys:String>
+    <sys:String x:Key="L_ErrScanFailed">Сканирование не удалось: {0}</sys:String>
+    <sys:String x:Key="L_ErrNeedBackup">Сначала загрузите файл .backup.</sys:String>
+    <sys:String x:Key="L_ErrNeedList">Сначала загрузите masterlist (.txt).</sys:String>
+
+    <sys:String x:Key="L_ErrFileNotFound">Файл не найден.</sys:String>
+
+    <sys:String x:Key="L_ErrBackupNotJson">Неверный файл. Ожидается backup Amnezia (*.backup, JSON).</sys:String>
+    <sys:String x:Key="L_ErrBackupInvalidJson">Неверный backup: не удалось прочитать JSON.</sys:String>
+    <sys:String x:Key="L_ErrBackupReadFailed">Не удалось прочитать файл.</sys:String>
+    <sys:String x:Key="L_ErrBackupNotBackup">Неверный backup: это не backup Amnezia VPN.</sys:String>
+    <sys:String x:Key="L_ErrBackupPlatform">Для настройки приложений экспортируйте резервную копию из Amnezia VPN на Windows. При импорте файла с другой платформы Windows-клиент может очистить список приложений.</sys:String>
+    <sys:String x:Key="L_ErrTemplateAppsMissing">В шаблоне отсутствует список исключений приложений. Создайте новый шаблон в AUH.</sys:String>
+
+    <sys:String x:Key="L_ErrMasterlistLooksJson">Неверный список. Похоже на JSON/backup. Выберите masterlist (.txt).</sys:String>
+    <sys:String x:Key="L_ErrMasterlistReadFailed">Не удалось прочитать masterlist.</sys:String>
+    <sys:String x:Key="L_ErrMasterlistEmpty">Masterlist пустой или не содержит валидных путей.</sys:String>
+
+    <sys:String x:Key="L_ErrWithDetails">{0}&#x0A;&#x0A;Детали: {1}</sys:String>
+
+    <sys:String x:Key="L_ToastReplaceBlocked">Замена backup заблокирована. Используйте «Сброс».</sys:String>
+    <sys:String x:Key="L_ErrReplaceBlocked">Замена backup блокируется после начала разметки. Чтобы начать заново — нажмите «Сброс».</sys:String>
+
+    <!-- Fix local -->
+    <sys:String x:Key="L_ErrFixLocalStart">Не удалось запустить PowerShell.</sys:String>
+    <sys:String x:Key="L_ErrFixLocalFailed">Не удалось применить исправление локальной сети.</sys:String>
+    <sys:String x:Key="L_ErrFixLocalFailedFmt">Исправление локальной сети не применено: {0}</sys:String>
+    <sys:String x:Key="L_ErrFixLocalDetect">Не удалось автоматически определить LAN/VPN-интерфейсы. Убедитесь, что VPN поднят и есть обычный default gateway.</sys:String>
+    <sys:String x:Key="L_ErrFixLocalNoBackup">Нечего откатывать. Сначала примените «Починить локалку».</sys:String>
+    <sys:String x:Key="L_ErrFixLocalParse">Не удалось разобрать вывод PowerShell.</sys:String>
+
+</ResourceDictionary>
